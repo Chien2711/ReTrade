@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "153876484556",
+    "project_id": "re-trade-app",
+    "storage_bucket": "re-trade-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:153876484556:android:0e3010649c6df0aba58d69",
+        "android_client_info": {
+          "package_name": "com.example.re_trade"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA_r2Vuw7d2Scks1EYW0ONJjH1NLmcYxlE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
